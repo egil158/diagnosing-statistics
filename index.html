@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Diagnosing Statistics Through Large-Scale Empirical Failures</title>
+
+  <meta name="description"
+    content="A foundational diagnosis of statistical inference through large-scale empirical failures and mathematical analysis.">
+
+  <style>
+    :root {
+      --bg: #fafafa;
+      --surface: #ffffff;
+      --text: #222222;
+      --muted: #666666;
+      --border: #dddddd;
+      --accent: #245c9c;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont,
+        "Segoe UI", Helvetica, Arial, sans-serif;
+      line-height: 1.65;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    nav {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-inner {
+      max-width: 1080px;
+      margin: auto;
+      padding: 16px 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .brand {
+      color: var(--text);
+      font-weight: 650;
+    }
+
+    main {
+      max-width: 1080px;
+      margin: auto;
+      padding: 0 24px;
+    }
+
+    header {
+      text-align: center;
+      padding: 70px 0 36px;
+    }
+
+    h1 {
+      font-size: clamp(34px, 5vw, 52px);
+      line-height: 1.2;
+      letter-spacing: -1.8px;
+      margin: 0 0 12px;
+    }
+
+    .subtitle {
+      font-size: clamp(18px, 3vw, 25px);
+      color: var(--muted);
+      margin: 0;
+    }
+
+    .author {
+      margin-top: 20px;
+      font-size: 15px;
+      color: var(--muted);
+    }
+
+    .intro {
+      max-width: 780px;
+      margin: 0 auto 40px;
+      font-size: 16px;
+      color: #444;
+      text-align: center;
+    }
+
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+      margin-bottom: 48px;
+    }
+
+    .project {
+      display: flex;
+      flex-direction: column;
+      padding: 26px;
+      min-height: 265px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      color: var(--text);
+      transition: border-color .15s, transform .15s;
+    }
+
+    .project:hover {
+      border-color: #888;
+      transform: translateY(-2px);
+    }
+
+    .project:focus-visible {
+      outline: 3px solid var(--accent);
+      outline-offset: 3px;
+    }
+
+    .card-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      color: #999;
+      font-size: 25px;
+    }
+
+    .category {
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 1.4px;
+      color: var(--muted);
+      margin-top: 15px;
+    }
+
+    h2 {
+      font-size: 23px;
+      line-height: 1.3;
+      letter-spacing: -.4px;
+      margin: 10px 0;
+    }
+
+    .project p {
+      font-size: 15px;
+      color: var(--muted);
+      margin: 0 0 22px;
+    }
+
+    .project-link {
+      margin-top: auto;
+      font-size: 14px;
+      font-weight: 550;
+      color: var(--accent);
+    }
+
+    @media (max-width: 650px) {
+      .projects {
+        grid-template-columns: 1fr;
+      }
+
+      header {
+        padding: 44px 0 28px;
+      }
+
+      .project {
+        min-height: 230px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <nav>
+    <div class="nav-inner">
+      <a class="brand" href="./">
+        Diagnosing Statistics
+      </a>
+    </div>
+  </nav>
+
+  <main>
+
+    <header>
+      <h1>Diagnosing Statistics</h1>
+
+      <p class="subtitle">
+        Through Large-Scale Empirical Failures
+      </p>
+
+      <p class="author">Egil Diau</p>
+    </header>
+
+    <p class="intro">
+      From large-scale empirical failures to the
+      mathematical foundations of statistical inference.
+    </p>
+
+    <section class="projects">
+
+      <!-- 01: Large-Scale Empirical Failures -->
+
+      <a class="project" href="https://egil158.github.io/absurd-science/" target="_blank" rel="noopener noreferrer">
+
+        <div class="card-top">
+          <span>01</span>
+          <span>↗</span>
+        </div>
+
+        <div class="category">
+          LARGE-SCALE EMPIRICAL FAILURES
+        </div>
+
+        <h2>Absurd Science</h2>
+
+        <p>
+          A large-scale collection of absurd scientific
+          findings across psychology, neuroscience,
+          medicine, political science, economics,
+          and other disciplines.
+        </p>
+
+        <span class="project-link">
+          Explore the database →
+        </span>
+      </a>
+
+
+      <!-- 02: Foundational Diagnosis -->
+
+      <a class="project" href="./foundational_diagnosis.pdf" target="_blank" rel="noopener noreferrer">
+
+        <div class="card-top">
+          <span>02</span>
+          <span>↗</span>
+        </div>
+
+        <div class="category">
+          FOUNDATIONAL DIAGNOSIS
+        </div>
+
+        <h2>
+          The Empirical Crisis of Statistical Inference:
+          A Foundational Diagnosis
+        </h2>
+
+        <p>
+          A foundational diagnosis of the empirical crisis
+          of statistical inference, examining what
+          statistical analysis actually computes and its
+          relationship to the original real-world system.
+        </p>
+
+        <span class="project-link">
+          Read the paper (PDF) →
+        </span>
+      </a>
+
+
+      <!-- 03: Statistical Defenses -->
+
+      <a class="project" href="https://egil158.github.io/absurd-defense/" target="_blank" rel="noopener noreferrer">
+
+        <div class="card-top">
+          <span>03</span>
+          <span>↗</span>
+        </div>
+
+        <div class="category">
+          STATISTICAL DEFENSES
+        </div>
+
+        <h2>Absurd Defense</h2>
+
+        <p>
+          A systematic collection of statistical defenses
+          and responses to the foundational problems
+          of statistical inference.
+        </p>
+
+        <span class="project-link">
+          Explore the defenses →
+        </span>
+      </a>
+
+
+      <!-- 04: Mathematical Foundations -->
+
+      <a class="project" href="https://zenodo.org/records/24460777" target="_blank" rel="noopener noreferrer">
+
+        <div class="card-top">
+          <span>04</span>
+          <span>↗</span>
+        </div>
+
+        <div class="category">
+          MATHEMATICAL FOUNDATIONS
+        </div>
+
+        <h2>The Mathematics of Statistical Inference</h2>
+
+        <p>
+          An examination of geometric operations in data
+          space, sample-size scaling, degrees of freedom,
+          and real-world measurement quantities.
+        </p>
+
+        <span class="project-link">
+          Read the paper →
+        </span>
+      </a>
+
+    </section>
+
+  </main>
+
+</body>
+
+</html>
